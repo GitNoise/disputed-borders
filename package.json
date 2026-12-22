@@ -1,0 +1,21 @@
+{
+  "name": "disputed-borders-spread",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "render": "vite build --ssr src/lib/Spread.svelte --outDir dist-ssr && node render.mjs"
+  },
+  "dependencies": {
+    "@expo-google-fonts/anton": "^0.4.2",
+    "@expo-google-fonts/archivo": "^0.4.2",
+    "@expo-google-fonts/space-mono": "^0.4.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/d3-geo": "^3.1.1",
+    "d3-geo": "^3.1.2",
+    "svelte": "^5.61.1",
+    "vite": "^8.4.4"
+  }
+}
