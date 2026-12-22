@@ -59,7 +59,7 @@ export function buildViews(disputed: { features: Area[] }): View[] {
     const label = (f: Area) => RENAMED[f.properties.area] ?? f.properties.area
     const features = disputed.features
       .filter((f) => f.properties.continent === key)
-      .sort((a, b) => label(a).localeCompare(label(b)))
+      .sort((a, b) => label(a).localeCompare(label(b), "en"))
     const entries = features.map((feature, i) => ({
       feature,
       number: i + 1,

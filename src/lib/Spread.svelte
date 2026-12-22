@@ -67,8 +67,8 @@
   const leads: Record<string, string> = {
     Africa: "Spain and France never left.",
     "South America": "Quiet, except Venezuela's claim.",
-    "North America": "The prize is the sea, not land.",
-    Europe: "The live ones all involve Russia.",
+    "North America": "Mostly small islands and reefs.",
+    Europe: "One war, over Russia's claims.",
     "Open ocean": "All still British or French.",
     Oceania: "Small states versus big powers.",
   }
@@ -240,7 +240,7 @@
     <rect x={OUTER} y={FOOT + 14} width={PAGE - OUTER - FOLD} height="1" />
     <rect x={PAGE + FOLD} y={FOOT + 14} width={PAGE - OUTER - FOLD} height="1" />
     <text x={OUTER} y={FOOT + 31}
-      >Maps, areas and the Most areas chart: Natural Earth 5.1.2 (May 2022). Its Seven seas is our Open ocean.</text
+      >Maps and areas: Natural Earth 5.1.2 (May 2022). Its Seven seas is our Open ocean. Most areas also uses my own research.</text
     >
     <text x={OUTER} y={FOOT + 45}>Kinds of dispute: my reading of Wikipedia, UN and ICJ documents and news, Dec 2026. NML = no man’s land.</text>
     <text x={OUTER} y={FOOT + 59}>Kashmir alone is seven areas, held by India, Pakistan and China. Missing: Russia’s 2022 claims on Kherson and Zaporizhzhia.</text>

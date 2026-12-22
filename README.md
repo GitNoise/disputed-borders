@@ -26,7 +26,9 @@ After a render, `node check-overlap.mjs` checks that no pins overlap.
   holds `ne_10m_admin_0_disputed_areas.geojson`.
 - The script swaps Serranilla Bank and Bajo Nuevo back to their own positions
   ([natural-earth-vector#1022](https://github.com/nvkelso/natural-earth-vector/issues/1022)).
-- `kinds.csv` holds the kind of each dispute, with notes and sources.
+- `kinds.csv` holds the kind of each dispute, with notes and sources. States
+  that hold or claim an area but are missing from Natural Earth are listed in
+  `OMITTED` in `prepare-data.py`.
 - `src/lib/sipri.ts` holds the SIPRI figures: Trends in World Military
   Expenditure, 2025; Trends in International Arms Transfers, 2025; SIPRI
   Yearbook 2026.

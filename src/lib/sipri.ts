@@ -14,12 +14,12 @@ export const RIVALS = [
   { state: "JAPAN", billions: 62, rise: 9.7 },
 ]
 // The disputed areas each figure belongs to, by continent and Natural
-// Earth name, as the parties to them are recorded there.
+// Earth name.
 const UKRAINE_AREAS = { Europe: ["Crimea", "Donetsk People's Republic", "Luhansk People's Republic"] }
 const KASHMIR_AREAS = {
   Asia: ["Azad Kashmir", "Gilgit-Baltistan", "Jammu and Kashmir", "Junagadh and Manavadar", "Shaksam Valley", "Siachen Glacier"],
 }
-const TAIWAN_AREAS = { Asia: ["Paracel Is.", "Pinnacle Is.", "Spratly Is.", "Taiwan"] }
+const TAIWAN_AREAS = { Asia: ["Paracel Is.", "Pinnacle Is.", "Scarborough Reef", "Spratly Is.", "Taiwan"] }
 
 export const UKRAINE_SPENDING = {
   value: "40%",

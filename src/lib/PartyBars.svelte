@@ -15,7 +15,7 @@
 
 <LabelBar {x} {y} {width} label="MOST AREAS" note="held or claimed" />
 {#each rows as d, i (d.state)}
-  {@const top = y + 27 + i * 13.6}
+  {@const top = y + 27 + i * 11.9}
   <text {x} y={top + 9.2} fill={QUIET} font-size="11" font-weight="700">{d.state}</text>
   <rect x={x + NAME} y={top + 2.5} width={bar(d.count)} height="5.5" fill={DISPUTE} />
   <text x={x + NAME + bar(d.count) + 5} y={top + 9.2} fill={QUIET} font-family={MONO} font-size="10.5">{d.count}</text>

@@ -61,7 +61,7 @@
 <rect {x} y={y + 129} {width} height="7" fill="url(#rise-key)" />
 <text {x} y={y + 146} fill={QUIET} font-family={MONO} font-size="9.5">0%</text>
 <text x={x + width} y={y + 146} fill={QUIET} font-family={MONO} font-size="9.5" text-anchor="end">+{MOST}%</text>
-<text {x} y={y + 165} fill={DISPUTE} font-weight="700" font-size="10.5">In 13 of the 99:<tspan fill={QUIET} font-weight="400">&#160;how</tspan></text>
+<text {x} y={y + 165} fill={DISPUTE} font-weight="700" font-size="10.5">In {areas[RIVALS[0].state]} of the 99:<tspan fill={QUIET} font-weight="400">&#160;how</tspan></text>
 <text {x} y={y + 178} fill={QUIET} font-size="10.5">many disputed areas it</text>
 <text {x} y={y + 191} fill={QUIET} font-size="10.5">holds or claims</text>
 <!-- A thin column with each band's labels beside it, centred on the band:
