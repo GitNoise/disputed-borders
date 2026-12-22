@@ -1,10 +1,10 @@
+![Disputed borders and territories, a magazine spread of 99 disputed areas](disputed-borders-3200.png)
+
 # Disputed borders and territories
 
 A two-page magazine spread mapping the 99 disputed areas in Natural Earth, with
 military and conflict figures from SIPRI as context. Built with Svelte 5, SVG
 and d3-geo.
-
-![The spread](disputed-borders-3200.png)
 
 ## Run
 
